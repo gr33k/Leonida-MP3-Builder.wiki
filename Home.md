@@ -1,1 +1,16 @@
-Welcome to the Leonida-MP3-Builder wiki!
+Build your own soundtrack for **Leonia Play**, the Leonia Mod Menu’s radio station. **Leonida MP3 Builder** turns MP3s into player-ready folders and can upload the finished library to your PS5.
+
+**[Download the Windows app](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.1.0/Leonida.MP3.Builder.exe)** · **[[User Manual]]** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
+
+### First time?
+
+1. Select **Add MP3s**, then **Match all** to find track titles, artists and artwork.
+2. Choose **Build locally** to prepare your folders. For console uploads, enter your FTP details in **Settings** and use **Test connection** first.
+3. Select **Build + upload**, then choose **Leonia Play** on the console.
+
+### Find an answer
+
+- [Pick the original recording or keep custom artwork](User-Manual#pick-a-recording-or-replace-a-cover)
+- [Connect the PS5](User-Manual#connect-the-ps5)
+- [Update changed files or force a full re-upload](User-Manual#choose-an-upload-mode)
+- [Troubleshoot missing matches, old artwork and FTP errors](User-Manual#troubleshooting)
