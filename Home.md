@@ -8,6 +8,8 @@ Build your own soundtrack for **Leonida Play**, the Leonida Mod Menu’s radio s
 2. Choose **Build locally** to prepare your folders. For console uploads, enter your FTP details in **Settings** and use **Test connection** first.
 3. Select **Build + upload**, then choose **Leonida Play** on the console.
 
+- [TV channels: streams and local videos](User-Manual#tv-channels)
+
 ### Find an answer
 
 - [Pick the original recording or keep custom artwork](User-Manual#pick-a-recording-or-replace-a-cover)
