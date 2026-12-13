@@ -1,6 +1,6 @@
 Build your own soundtrack for **Leonida Play**, the Leonida Mod Menu’s radio station. **Leonida MP3 Builder** turns MP3s into player-ready folders and can upload the finished library to your PS5.
 
-**[Download the Windows app](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.1.0/Leonida.MP3.Builder.exe)** · **[[User Manual]]** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
+**[Download the Windows app](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.2.0/Leonida.MP3.Builder.exe)** · **[[User Manual]]** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
 
 ### First time?
 
