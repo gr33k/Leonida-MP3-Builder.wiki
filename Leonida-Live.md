@@ -1,10 +1,12 @@
-# Leonida Live 1.0.0 — Jellyfin server plugin
+# Leonida Live for Jellyfin 1.0.0 — live TV plugin
+
+The download is `Leonida.Live.v1.0.0.zip`. Jellyfin lists the installed plugin as **Leonida Live**. Version 1.0.0 refers to the plugin; the tested server version is Jellyfin 12.2.0.
 
 Install this optional plugin **on the Jellyfin server** to watch live tuner channels from Leonida's PS5 TV menu. After the first sync, you can close Leonida Media Builder and turn off the Windows PC. Jellyfin and the tuner must stay online. If your PC hosts Jellyfin, that PC still needs to run the server.
 
 Skip the plugin for radio, local videos, Jellyfin movies and episodes, or direct HLS and MPEG-TS streams.
 
-**Downloads:** [Leonida Live ZIP](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip) · [Windows builder](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe) · [Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)
+**Downloads:** [Leonida Live ZIP](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip) · [Windows builder](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe) · [Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)
 
 The ZIP is for manual installation. You don't need a plugin repository, a separate service or the .NET SDK. Install the DLL only on the machine running Jellyfin. For the console menu, follow the `README.txt` inside the separate menu archive.
 

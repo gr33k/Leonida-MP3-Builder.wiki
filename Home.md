@@ -2,15 +2,15 @@
 
 Manage Leonida Play, eight personal radio stations and the TV menu from one Windows app. Preview media, prepare files and sync over FTP. Once synced, the PS5 reads local media directly. Jellyfin streams need the server online.
 
-**[Windows downloads](https://github.com/gr33k/Leonida-MP3-Builder/releases/latest)** · **[User manual](User-Manual)** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
+**[Windows downloads](https://github.com/gr33k/Leonida-Media-Builder/releases/latest)** · **[User manual](User-Manual)** · **[Run from source](https://github.com/gr33k/Leonida-Media-Builder#run-from-source)**
 
-**[Download v0.3.0](https://github.com/gr33k/Leonida-MP3-Builder/releases/tag/v0.3.0)** · [What's new](Release-Notes) · [Jellyfin plugin installation](Leonida-Live) · [In-game screenshots](PS5-Playback)
+**[Download v0.3.0](https://github.com/gr33k/Leonida-Media-Builder/releases/tag/v0.3.0)** · [What's new](Release-Notes) · [Jellyfin plugin installation](Leonida-Live) · [In-game screenshots](PS5-Playback)
 
 | Radio Stations | TV Stations |
 | --- | --- |
-| ![Radio library and track artwork](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png) | ![Local uploads and Jellyfin channels](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png) |
+| ![Radio library and track artwork](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-radio.png) | ![Local uploads and Jellyfin channels](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-tv.png) |
 
-![Jellyfin live TV playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-live.jpg)
+![Jellyfin live TV playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/ps5-jellyfin-live.jpg)
 
 ### First time?
 

@@ -1,6 +1,6 @@
 # Leonida Media Builder v0.3.0: user manual
 
-Use **Radio Stations** for Leonida Play and personal stations. Use **TV Stations** for local videos, direct streams and Jellyfin. The Windows app builds and syncs your library; the PS5 reads the finished files. Check the [release page](https://github.com/gr33k/Leonida-MP3-Builder/releases) for your version. Earlier releases have different controls.
+Use **Radio Stations** for Leonida Play and personal stations. Use **TV Stations** for local videos, direct streams and Jellyfin. The Windows app builds and syncs your library; the PS5 reads the finished files. Check the [release page](https://github.com/gr33k/Leonida-Media-Builder/releases) for your version. Earlier releases have different controls.
 
 ## Play media in the app
 
@@ -12,7 +12,7 @@ For Jellyfin movies and episodes, click or drag the timeline to jump anywhere. C
 
 ## Build a library
 
-![Radio Stations with a selected song, artwork and station queues](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png)
+![Radio Stations with a selected song, artwork and station queues](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-radio.png)
 
 Choose **Add audio**, select your files, then click **Match all**. Select a local row to inspect its artwork or edit **Search title** and **Search artist**. Typing changes the search fields, not the row immediately. **Find metadata + cover** applies a successful match; building also saves manual edits. The queue filter changes what you see, not which songs get built.
 
@@ -35,7 +35,7 @@ LeonidaPlayer/
 
 ## TV channels
 
-![TV Stations showing local uploads, Jellyfin channels and PS5 sync status](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png)
+![TV Stations showing local uploads, Jellyfin channels and PS5 sync status](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-tv.png)
 
 Leonida Menu v0.7.1 lists M3U channels from `/data/leonida/mods/tv/m3u`. **Sync TV** writes `tv.m3u` there. The legacy `/data/leonida/tv.m3u` is preserved. Choose a channel in the TV Menu, then at a TV hold **L2** and go right past Weazel News.
 
@@ -61,7 +61,7 @@ The mod menu adds up to eight personal radio stations to the game’s radio whee
 
 - Select a station card to see its tracks. **PS5 only** tracks appear from the console listing. Use **Compare with PS5** to download tracks before editing them.
 - **＋ Add audio** accepts MP3, FLAC, WAV and OGG. **Match all** and **Find metadata + cover** fill in titles, artists and cover art; **Review every match** sits next to Match all.
-- **Station options → Add audio folder** imports a folder and its subfolders. The [v0.7 changelog](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.2.0/LeonidaMenu_v0.7.zip) documents **2,000 songs per personal station**. The builder keeps larger queues and flags them above the list. Split larger libraries across stations for in-game playback. The changelog does not specify a count for Leonida Play.
+- **Station options → Add audio folder** imports a folder and its subfolders. The [v0.7 changelog](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.2.0/LeonidaMenu_v0.7.zip) documents **2,000 songs per personal station**. The builder keeps larger queues and flags them above the list. Split larger libraries across stations for in-game playback. The changelog does not specify a count for Leonida Play.
 - Building into a station keeps the quality: FLAC, WAV and OGG become FLAC, and MP3 stays MP3. Titles, artists and the cover art are written into each file. Leonida Play takes MP3 folders only.
 - **Station options** includes **Refresh PS5 listings**, **Sync to PS5**, **Pull from PS5**, **Compare with PS5…**, **Reload from folder** and **Open folder**. Compare lists files by size so you can download or delete individual files.
 - **＋** creates a station (up to eight), and **Rename**, **Delete** and **Artwork…** manage it. Duplicate songs (same artist and title in another format) are set aside in `LeonidaStations/.Duplicates` instead of being uploaded twice.

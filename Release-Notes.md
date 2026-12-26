@@ -4,24 +4,24 @@
 
 | Radio Stations | TV Stations |
 | --- | --- |
-| [![Station queues and artwork editor](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png)](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png) | [![Local videos and Jellyfin channels in the Windows app](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png)](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png) |
+| [![Station queues and artwork editor](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-radio.png)](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-radio.png) | [![Local videos and Jellyfin channels in the Windows app](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-tv.png)](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/app-tv.png) |
 
 ## 📥 Pick your downloads
 
 | File | Where it goes |
 | --- | --- |
-| **[Leonida Media Builder • Windows x64](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe)** | Run the EXE on your PC. Python, VLC and FFmpeg are included. |
-| **[Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)** | Original menu archive for PS5. Read its `README.txt`. Skip if already installed. |
-| **[Leonida Live v1.0.0 • Jellyfin plugin](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip)** | Optional for live tuner channels. Includes the server DLL and `INSTALL.md`. Tested on Jellyfin 12.2.0. |
-| [SHA256SUMS.txt](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/SHA256SUMS.txt) | Verify all three downloads. |
+| **[Leonida Media Builder • Windows x64](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe)** | Run the EXE on your PC. Python, VLC and FFmpeg are included. |
+| **[Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)** | Original menu archive for PS5. Read its `README.txt`. Skip if already installed. |
+| **[Leonida Live for Jellyfin • v1.0.0](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip)** | Optional server plugin for live tuner channels. Includes the DLL and `INSTALL.md`. Tested on Jellyfin 12.2.0. |
+| [SHA256SUMS.txt](https://github.com/gr33k/Leonida-Media-Builder/releases/download/v0.3.0/SHA256SUMS.txt) | Verify all three downloads. |
 
 ## 📺 On the in-game TV
 
 | Jellyfin Live TV • National Geographic | Jellyfin movie • American Psycho |
 | --- | --- |
-| ![Channel 621 playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-live.jpg) | ![American Psycho playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-movie.jpg) |
+| ![Channel 621 playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/ps5-jellyfin-live.jpg) | ![American Psycho playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/ps5-jellyfin-movie.jpg) |
 | **Local upload • Cow Tipping** | **Compatibility copy • Wall of Youth** |
-| ![Local video playing from PS5 storage](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-local-video.jpg) | ![Re-encoded episode playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-wall-of-youth.jpg) |
+| ![Local video playing from PS5 storage](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/ps5-local-video.jpg) | ![Re-encoded episode playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-Media-Builder@9018e00/assets/ps5-wall-of-youth.jpg) |
 
 - **Jellyfin Live TV:** Leonida Live opens a tuner on demand and requests release when you switch away. Eight HDHomeRun PRIME channels were tested. Keep Jellyfin and the tuner online.
 - **Jellyfin Movies & TV Shows:** Browse films and individual episodes in separate tabs. Play directly from your server without the live plugin.
@@ -43,6 +43,6 @@
 
 **Upgrading:** Keep your existing media. The v0.7.1 playlist is written to `/data/leonida/mods/tv/m3u/tv.m3u`. The old root playlist is preserved. FTP is unencrypted and playable playlists contain a plaintext Jellyfin key. Use a trusted network and keep playlists private.
 
-[Plugin installation: Windows, Linux, Docker & NAS](https://github.com/gr33k/Leonida-MP3-Builder/wiki/Leonida-Live) · [User manual](https://github.com/gr33k/Leonida-MP3-Builder/wiki/User-Manual) · [PS5 screenshots](https://github.com/gr33k/Leonida-MP3-Builder/wiki/PS5-Playback) · [Full changelog](https://github.com/gr33k/Leonida-MP3-Builder/compare/v0.2.0...v0.3.0)
+[Plugin installation: Windows, Linux, Docker & NAS](https://github.com/gr33k/Leonida-Media-Builder/wiki/Leonida-Live) · [User manual](https://github.com/gr33k/Leonida-Media-Builder/wiki/User-Manual) · [PS5 screenshots](https://github.com/gr33k/Leonida-Media-Builder/wiki/PS5-Playback) · [Full changelog](https://github.com/gr33k/Leonida-Media-Builder/compare/v0.2.0...v0.3.0)
 
 Independent companion utility. Credit to AlexZero for Leonida Mod Menu. Bring your own media.
