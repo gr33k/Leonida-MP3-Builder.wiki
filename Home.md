@@ -6,7 +6,7 @@ Manage Leonida Play, eight personal radio stations and the TV menu from one Wind
 
 This wiki covers v0.3.0. If the latest download is v0.2.0, it is the earlier MP3 Builder. See [what changed](Release-Notes).
 
-![Jellyfin live TV playing on PS5](https://raw.githubusercontent.com/gr33k/Leonida-MP3-Builder/master/assets/ps5-jellyfin-live.jpg)
+![Jellyfin live TV playing on PS5](https://raw.githubusercontent.com/gr33k/Leonida-MP3-Builder/refs/heads/master/assets/ps5-jellyfin-live.jpg)
 
 ### First time?
 
