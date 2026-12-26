@@ -4,9 +4,13 @@ Manage Leonida Play, eight personal radio stations and the TV menu from one Wind
 
 **[Windows downloads](https://github.com/gr33k/Leonida-MP3-Builder/releases/latest)** · **[User manual](User-Manual)** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
 
-This wiki covers v0.3.0. If the latest download is v0.2.0, it is the earlier MP3 Builder. See [what changed](Release-Notes).
+**[Download v0.3.0](https://github.com/gr33k/Leonida-MP3-Builder/releases/tag/v0.3.0)** · [What's new](Release-Notes) · [Jellyfin plugin installation](Leonida-Live) · [In-game screenshots](PS5-Playback)
 
-![Jellyfin live TV playing on PS5](https://raw.githubusercontent.com/gr33k/Leonida-MP3-Builder/refs/heads/master/assets/ps5-jellyfin-live.jpg)
+| Radio Stations | TV Stations |
+| --- | --- |
+| ![Radio library and track artwork](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png) | ![Local uploads and Jellyfin channels](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png) |
+
+![Jellyfin live TV playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/national-geographic-ps5.jpg)
 
 ### First time?
 

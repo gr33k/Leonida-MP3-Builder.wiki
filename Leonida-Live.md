@@ -4,6 +4,10 @@ Install this optional plugin **on the Jellyfin server** to watch live tuner chan
 
 Skip the plugin for radio, local videos, Jellyfin movies and episodes, or direct HLS and MPEG-TS streams.
 
+**Downloads:** [Leonida Live ZIP](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip) · [Windows builder](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe) · [Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)
+
+The ZIP is for manual installation. You don't need a plugin repository, a separate service or the .NET SDK. Install the DLL only on the machine running Jellyfin. For the console menu, follow the `README.txt` inside the separate menu archive.
+
 ## Before installing
 
 - **Tested versions:** Jellyfin Server 12.2.0, Leonida Media Builder 0.3.0 and an HDHomeRun PRIME. The playlist targets Leonida Menu v0.7.1. Other Jellyfin versions may require a different plugin build.
@@ -11,6 +15,23 @@ Skip the plugin for radio, local videos, Jellyfin movies and episodes, or direct
 - Use a server address reachable from **both** the builder and PS5. Prefer HTTPS with a trusted certificate. `localhost` on the PS5 would point to the console itself.
 - The plugin uses Jellyfin's existing internal HTTP port on `127.0.0.1` inside the server or container. It adds no listening port. Keep the internal listener available even if a reverse proxy handles HTTPS.
 - **Protect the API key.** The PS5 playlist and exported M3U files contain a working Jellyfin key in plain text. FTP is unencrypted. Use a dedicated, revocable key on a trusted network. Treat playlist backups, URLs, screenshots and proxy logs as sensitive.
+
+### First-time tuner setup
+
+1. Sign in to Jellyfin as an administrator. In **Dashboard → Live TV**, add a tuner device. For an HDHomeRun, choose the discovered device or enter its LAN address. Save and let Jellyfin import the lineup.
+2. In **Dashboard → Users**, open the playback account. Check Live TV access and permission to play audio and video that require transcoding. Under **Dashboard → Playback → Transcoding**, use the same working FFmpeg settings as your other clients.
+3. Open **Live TV → Channels** in Jellyfin itself. Play a channel, change channels and stop playback to free the tuner. Resolve any tuner or transcoding error here before installing the plugin.
+
+### Find the right plugins folder
+
+In the Jellyfin dashboard, open **Paths** or check the startup log for **Program data path**. Append `plugins` to that path. These are examples; the path reported by your instance takes priority.
+
+| Server | Where to copy the extracted folder | How to restart when idle |
+| --- | --- | --- |
+| Windows service | Usually `C:\ProgramData\Jellyfin\Server\plugins\`. For a tray or portable install, use its reported data path. | Open Services, select Jellyfin Server and choose **Restart**. For a tray install, exit and start Jellyfin again. |
+| Linux package | Usually `/var/lib/jellyfin/plugins/`. Ensure the `jellyfin` service user can traverse the folder and read the DLL. | Restart `jellyfin` in the service manager or run `sudo systemctl restart jellyfin`. |
+| Docker / Compose | Inspect the container's **Mounts**. If the data path is `/config`, use `plugins/` under the host's `/config` mount. For `/config/data`, use `data/plugins/` under that mount. | Restart only the Jellyfin container from your container manager or use `docker compose restart jellyfin` if the service is named `jellyfin`. |
+| Synology / NAS | In Container Manager, open Jellyfin's volume settings. Use File Station to open the host folder mapped to `/config`, then follow the Docker rule above. | Restart Jellyfin in Container Manager. Keep the configuration volume attached. |
 
 ## 1. Install once
 
@@ -31,9 +52,9 @@ Skip the plugin for radio, local videos, Jellyfin movies and episodes, or direct
 
 ## 2. Configure Media Builder
 
-1. In Jellyfin **Dashboard → API Keys**, create a key for Leonida. Keep it private. An existing dedicated key also works.
+1. In Jellyfin **Dashboard → API Keys**, click **+**, enter `Leonida Media Builder` as the app name and save. Copy the key privately. An existing dedicated key also works. Jellyfin API keys have broad server access; a separate key lets you revoke this one independently.
 2. Open **TV Stations → Jellyfin**. Enter your Jellyfin address, including its base path if configured, and the API key. **Remember in Windows Credential Manager** is optional and protects the saved PC copy only.
-3. Select **Live TV channels → Fetch**. In **Live TV**, search and tick the channels, then choose **Add selected**. If you already imported the channels, skip this step. Fetch hides existing entries.
+3. Select **Live TV channels**. For on-demand playback also select **Movies and episodes**. Click **Fetch**, search the **Live TV**, **Movies** and **TV Shows** tabs, tick your choices, then choose **Add selected**. Existing entries are hidden. If you already have a lineup, use **Apply settings** to update its key.
 4. In **Settings**, set the PS5 FTP address and port, test the connection and save. Start FTP on the console if necessary.
 5. Click **Sync TV**. Review the replacement and key warning. If the app says live channels will be skipped, decline and check the troubleshooting section. Otherwise approve the update. **Sync all** runs the same operation plus radio sync.
 
@@ -50,6 +71,9 @@ When you select a channel, the plugin opens a tuner session, streams through Jel
 ## Troubleshooting
 
 - **Needs plugin / plugin unavailable:** Confirm the correct folder, one copy of the DLL, server restart and active plugin status. Check the API key, server address and live-TV permission. If using a reverse proxy, allow the Jellyfin base path plus `/Leonida/Capabilities` and `/Leonida/Live/`, preserve query parameters and allow long streaming responses. Disable response buffering for live video.
+- **Missing or incompatible plugin:** Check **Dashboard → Logs** after restart for `Leonida Live`. Verify the server version, service permissions and folder depth. On Windows, if the downloaded ZIP has an **Unblock** checkbox under Properties, verify the release checksum before unblocking and extracting again. Do not install a second copy from the EXE.
+- **No channels in Fetch:** Confirm the server has imported the tuner lineup, Live TV is selected and the entries are not already in the builder. Try clearing the tab search.
+- **Changing a key:** Create a replacement, use **Apply settings**, then **Sync TV** and check playback. Revoke the old key and discard any exported playlists containing it. If a key was exposed, revoke it immediately.
 - **Login / HTTP 401 or 403:** Update the dedicated key under **Jellyfin → Apply settings**, verify permissions and sync again. Revoke exposed keys immediately.
 - **HTTP 502 or 503 / no picture:** Test the channel in Jellyfin. Check tuner availability, recordings, transcoding logs and the internal HTTP listener. A channel may take several seconds to tune. Protected broadcasts may be unavailable.
 - **PC works but PS5 fails:** Verify the server URL resolves from the PS5 network and the console can reach the server. Check the playlist path and reload the TV menu. An **OK** probe verifies a short sample; it cannot confirm in-game playback.

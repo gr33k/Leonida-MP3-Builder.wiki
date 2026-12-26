@@ -12,6 +12,8 @@ For Jellyfin movies and episodes, click or drag the timeline to jump anywhere. C
 
 ## Build a library
 
+![Radio Stations with a selected song, artwork and station queues](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png)
+
 Choose **Add audio**, select your files, then click **Match all**. Select a local row to inspect its artwork or edit **Search title** and **Search artist**. Typing changes the search fields, not the row immediately. **Find metadata + cover** applies a successful match; building also saves manual edits. The queue filter changes what you see, not which songs get built.
 
 Click **Build locally**. The default output is `Documents/LeonidaPlayer`; change it in **Settings**. Each track needs a distinct folder name after punctuation is removed. The builder has no track-count cap. Leonida Play accepts MP3s up to **64 MiB** each. Covers are optional; oversized images are fitted within **2048 × 2048**.
@@ -32,6 +34,8 @@ LeonidaPlayer/
 - **Revisit a built track:** Open **Local builds**, select tracks, then **Add to queue → Match all → Rescan all**. Leave **Keep existing cover images** checked to protect custom art. Uncheck it to replace a wrong cover, then build again.
 
 ## TV channels
+
+![TV Stations showing local uploads, Jellyfin channels and PS5 sync status](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png)
 
 Leonida Menu v0.7.1 lists M3U channels from `/data/leonida/mods/tv/m3u`. **Sync TV** writes `tv.m3u` there. The legacy `/data/leonida/tv.m3u` is preserved. Choose a channel in the TV Menu, then at a TV hold **L2** and go right past Weazel News.
 
@@ -126,4 +130,4 @@ python tools/build_windows.py
 
 `tools/fetch_ffmpeg.py` downloads the static FFmpeg build for TV conversion. `tools/fetch_vlc.py` verifies and extracts the Windows x64 VLC 3.0.24 runtime. Their license files are bundled from `assets/ffmpeg/LICENSE.txt` and `assets/vlc/COPYING.txt`. The standalone executable is written to `dist/Leonida Media Builder.exe`.
 
-The same build produces `Leonida.Live.v1.0.0.zip` with `INSTALL.md` and `SHA256SUMS.txt` alongside the archive. Use `--plugin-only` to build just the ZIP with Python and the .NET 10 SDK. For GitHub, run `python tools/build_windows.py --release --distpath dist-v0.3.0`. This stages the EXE and ZIP with their release filenames, checksums and draft release notes. It does not publish them.
+The same build produces `Leonida.Live.v1.0.0.zip` with `INSTALL.md` and `SHA256SUMS.txt` alongside the archive. Use `--plugin-only` to build just the ZIP with Python and the .NET 10 SDK. For GitHub, run `python tools/build_windows.py --release --distpath dist-v0.3.0`. This stages the EXE and ZIP with their release filenames, checksums and draft release notes. To include the original menu archive in the manifest, add `--menu-archive "path/to/LeonidaMenu_v0.7.1.zip"`. It does not publish them.

@@ -1,23 +1,48 @@
-# Leonida Media Builder v0.3.0
+# Leonida Media Builder v0.3.0 • Radio & TV
 
-## Live TV with the builder closed
+**Pick a station. Tune a live channel. Start a movie from the couch.** The Windows companion for AlexZero’s Leonida Mod Menu now handles both radio and TV in GTA VI on PS5. Sync once, close the builder and choose what to play in game.
 
-**Leonida Live 1.0.0** is an optional plugin for Jellyfin Server 12.2.0. It opens a tuner when a channel is requested and releases it on disconnect. Jellyfin and your tuner must remain online. Movies, episodes, radio and direct streams work without the plugin.
+| Radio Stations | TV Stations |
+| --- | --- |
+| [![Station queues and artwork editor](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png)](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png) | [![Local videos and Jellyfin channels in the Windows app](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png)](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png) |
 
-- **Windows:** Download `Leonida.Media.Builder.exe`. It includes the plugin DLL under **TV Stations → Library → Jellyfin live TV…**.
-- **Jellyfin administrators:** Download `Leonida.Live.v1.0.0.zip`, open `INSTALL.md` and copy the enclosed `Leonida Live_1.0.0.0` folder to the server's active `plugins` directory. Use one installation method only.
-- **Verification:** `SHA256SUMS.txt` lists the checksums for both downloads.
+## 📥 Pick your downloads
 
-Restart Jellyfin when idle, confirm the plugin is active, then open **TV Stations → Jellyfin** and add live channels. Existing users can keep their lineup. Run **Sync TV** once to publish reusable links. The playlist contains a plaintext API key and FTP is unencrypted. Use a dedicated key on a trusted network.
+| File | Where it goes |
+| --- | --- |
+| **[Leonida Media Builder • Windows x64](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Media.Builder.exe)** | Run the EXE on your PC. Python, VLC and FFmpeg are included. |
+| **[Leonida Menu v0.7.1](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/LeonidaMenu_v0.7.1.zip)** | Original menu archive for PS5. Read its `README.txt`. Skip if already installed. |
+| **[Leonida Live v1.0.0 • Jellyfin plugin](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/Leonida.Live.v1.0.0.zip)** | Optional for live tuner channels. Includes the server DLL and `INSTALL.md`. Tested on Jellyfin 12.2.0. |
+| [SHA256SUMS.txt](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.3.0/SHA256SUMS.txt) | Verify all three downloads. |
 
-Tested with eight HDHomeRun PRIME channels on Jellyfin 12.2.0, including switching back to a previous channel. In-game PS5 playback was confirmed for National Geographic (channel 621), the Jellyfin movie *American Psycho* and a local episode of *Beavis and Butt-Head* (*Cow Tipping*).
+## 📺 On the in-game TV
 
-## Other changes
+| Jellyfin Live TV • National Geographic | Jellyfin movie • American Psycho |
+| --- | --- |
+| ![Channel 621 playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/national-geographic-ps5.jpg) | ![American Psycho playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/american-psycho-ps5.jpg) |
+| **Local upload • Cow Tipping** | **Compatibility copy • Wall of Youth** |
+| ![Local video playing from PS5 storage](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/cow-tipping-ps5.jpg) | ![Re-encoded episode playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/wall-of-youth-ps5.jpg) |
 
-- Jump through Jellyfin movies and episodes with the preview timeline or skip ten seconds with the left and right arrow keys. The PS5 still receives the console-compatible stream.
-- Right-click a local video and choose **Re-encode for compatibility…** to create a separate copy. The converter now selects this profile automatically for non-square pixels, high frame rates and unsupported pixel formats.
-- Interrupted radio downloads preserve the previous local file until the new file has the expected size.
+- **Jellyfin Live TV:** Leonida Live opens a tuner on demand and requests release when you switch away. Eight HDHomeRun PRIME channels were tested. Keep Jellyfin and the tuner online.
+- **Jellyfin Movies & TV Shows:** Browse films and individual episodes in separate tabs. Play directly from your server without the live plugin.
+- **Local video uploads:** Add a file or an entire season. The builder converts it for PS5 and uploads it over FTP. Play from **All videos** with the builder and Jellyfin offline.
+- **Compatibility conversion:** Right-click a local video to make a separate H.264 Baseline copy. Non-square pixels, high frame rates and unsupported pixel formats trigger this profile automatically.
 
-- Manage eight personal radio stations alongside Leonida Play. Import whole folders without the old 256-song cap. Leonida documents 2,000 songs per personal station.
-- Preview local, PS5 and Jellyfin media in the app. Browse Live TV, Movies and TV Shows separately.
-- Sync radio, TV or both. The v0.7.1 TV playlist goes to `/data/leonida/mods/tv/m3u/tv.m3u`; the legacy root playlist is preserved.
+## 🎧 Radio and desktop playback
+
+- Manage Leonida Play and eight personal stations. Add whole folders, match metadata and artwork, and preserve FLAC in personal stations.
+- The 256-song import cap is gone. Leonida documents 2,000 songs per personal station.
+- Preview PC and PS5 files, Jellyfin and supported streams. Scrub through on-demand titles or jump ten seconds in either direction.
+- **Sync radio**, **Sync TV** or **Sync all**. Compare with the console before transferring. Interrupted radio downloads preserve the previous local file.
+
+## 🔧 Live TV in three steps
+
+1. Confirm your tuner already plays in Jellyfin. Extract the plugin ZIP and copy `Leonida Live_1.0.0.0` into the active Jellyfin data directory’s `plugins` folder.
+2. Restart Jellyfin when idle. Check **Dashboard → Plugins → My Plugins** for Leonida Live. Create a dedicated API key.
+3. In **TV Stations → Jellyfin**, enter your server and key. Select **Live TV channels → Fetch → Add selected**, configure PS5 FTP and run **Sync TV**. Open **All channels** in game.
+
+**Upgrading:** Keep your existing media. The v0.7.1 playlist is written to `/data/leonida/mods/tv/m3u/tv.m3u`. The old root playlist is preserved. FTP is unencrypted and playable playlists contain a plaintext Jellyfin key. Use a trusted network and keep playlists private.
+
+[Plugin installation: Windows, Linux, Docker & NAS](https://github.com/gr33k/Leonida-MP3-Builder/wiki/Leonida-Live) · [User manual](https://github.com/gr33k/Leonida-MP3-Builder/wiki/User-Manual) · [PS5 screenshots](https://github.com/gr33k/Leonida-MP3-Builder/wiki/PS5-Playback) · [Full changelog](https://github.com/gr33k/Leonida-MP3-Builder/compare/v0.2.0...v0.3.0)
+
+Independent companion utility. Credit to AlexZero for Leonida Mod Menu. Bring your own media.
