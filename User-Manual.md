@@ -12,7 +12,7 @@ For Jellyfin movies and episodes, click or drag the timeline to jump anywhere. C
 
 ## Build a library
 
-![Radio Stations with a selected song, artwork and station queues](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png)
+![Radio Stations with a selected song, artwork and station queues](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png)
 
 Choose **Add audio**, select your files, then click **Match all**. Select a local row to inspect its artwork or edit **Search title** and **Search artist**. Typing changes the search fields, not the row immediately. **Find metadata + cover** applies a successful match; building also saves manual edits. The queue filter changes what you see, not which songs get built.
 
@@ -35,7 +35,7 @@ LeonidaPlayer/
 
 ## TV channels
 
-![TV Stations showing local uploads, Jellyfin channels and PS5 sync status](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png)
+![TV Stations showing local uploads, Jellyfin channels and PS5 sync status](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png)
 
 Leonida Menu v0.7.1 lists M3U channels from `/data/leonida/mods/tv/m3u`. **Sync TV** writes `tv.m3u` there. The legacy `/data/leonida/tv.m3u` is preserved. Choose a channel in the TV Menu, then at a TV hold **L2** and go right past Weazel News.
 

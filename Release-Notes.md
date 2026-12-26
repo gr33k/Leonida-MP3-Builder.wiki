@@ -4,7 +4,7 @@
 
 | Radio Stations | TV Stations |
 | --- | --- |
-| [![Station queues and artwork editor](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png)](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png) | [![Local videos and Jellyfin channels in the Windows app](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png)](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png) |
+| [![Station queues and artwork editor](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png)](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png) | [![Local videos and Jellyfin channels in the Windows app](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png)](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png) |
 
 ## 📥 Pick your downloads
 
@@ -19,9 +19,9 @@
 
 | Jellyfin Live TV • National Geographic | Jellyfin movie • American Psycho |
 | --- | --- |
-| ![Channel 621 playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/national-geographic-ps5.jpg) | ![American Psycho playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/american-psycho-ps5.jpg) |
+| ![Channel 621 playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-live.jpg) | ![American Psycho playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-movie.jpg) |
 | **Local upload • Cow Tipping** | **Compatibility copy • Wall of Youth** |
-| ![Local video playing from PS5 storage](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/cow-tipping-ps5.jpg) | ![Re-encoded episode playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/wall-of-youth-ps5.jpg) |
+| ![Local video playing from PS5 storage](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-local-video.jpg) | ![Re-encoded episode playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-wall-of-youth.jpg) |
 
 - **Jellyfin Live TV:** Leonida Live opens a tuner on demand and requests release when you switch away. Eight HDHomeRun PRIME channels were tested. Keep Jellyfin and the tuner online.
 - **Jellyfin Movies & TV Shows:** Browse films and individual episodes in separate tabs. Play directly from your server without the live plugin.

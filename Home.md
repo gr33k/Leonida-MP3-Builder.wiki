@@ -8,9 +8,9 @@ Manage Leonida Play, eight personal radio stations and the TV menu from one Wind
 
 | Radio Stations | TV Stations |
 | --- | --- |
-| ![Radio library and track artwork](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-radio.png) | ![Local uploads and Jellyfin channels](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/app-tv.png) |
+| ![Radio library and track artwork](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-radio.png) | ![Local uploads and Jellyfin channels](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/app-tv.png) |
 
-![Jellyfin live TV playing on PS5](https://raw.githubusercontent.com/wiki/gr33k/Leonida-MP3-Builder/images/national-geographic-ps5.jpg)
+![Jellyfin live TV playing on PS5](https://cdn.jsdelivr.net/gh/gr33k/Leonida-MP3-Builder@9018e00/assets/ps5-jellyfin-live.jpg)
 
 ### First time?
 
