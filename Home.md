@@ -1,16 +1,22 @@
-Build your own soundtrack for **Leonida Play**, the Leonida Mod Menu’s radio station, and your own channels for its **TV Menu**. **Leonida MP3 Builder** turns MP3s and videos into player-ready files and uploads the libraries to your PS5.
+# Leonida Media Builder
 
-![Leonida MP3 Builder TV channels window](https://raw.githubusercontent.com/gr33k/Leonida-MP3-Builder/master/assets/tv-channels.png)
+Manage Leonida Play, eight personal radio stations and the TV menu from one Windows app. Preview media, prepare files and sync over FTP. Once synced, the PS5 reads local media directly. Jellyfin streams need the server online.
 
-**[Download the Windows app](https://github.com/gr33k/Leonida-MP3-Builder/releases/download/v0.2.0/Leonida.MP3.Builder.exe)** · **[[User Manual]]** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
+**[Windows downloads](https://github.com/gr33k/Leonida-MP3-Builder/releases/latest)** · **[User manual](User-Manual)** · **[Run from source](https://github.com/gr33k/Leonida-MP3-Builder#run-from-source)**
+
+This wiki covers v0.3.0. If the latest download is v0.2.0, it is the earlier MP3 Builder. See [what changed](Release-Notes).
+
+![Jellyfin live TV playing on PS5](https://raw.githubusercontent.com/gr33k/Leonida-MP3-Builder/master/assets/ps5-jellyfin-live.jpg)
 
 ### First time?
 
-1. Select **Add MP3s**, then **Match all** to find track titles, artists and artwork.
+1. In **Radio Stations**, select a station and **Add audio**, then **Match all** to find track titles, artists and artwork.
 2. Choose **Build locally** to prepare your folders. For console uploads, enter your FTP details in **Settings** and use **Test connection** first.
-3. Select **Build + upload**, then choose **Leonida Play** on the console.
+3. Select **Build + upload**, then choose the station on the console.
 
 - [TV channels: streams and local videos](User-Manual#tv-channels)
+- [Set up Leonida Live on Jellyfin](Leonida-Live)
+- [In-game screenshots and compatibility conversion](PS5-Playback)
 
 ### Find an answer
 
